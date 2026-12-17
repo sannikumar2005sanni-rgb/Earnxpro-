@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <meta name="theme-color" content="#07111f">
-<title>EarnX Pro v1.2</title>
+<title>Earnxpro</title>
 
 <!-- FIREBASE SDKs (v10 Modular Web) -->
 <script type="module">
@@ -3735,7 +3735,7 @@ body.no-3d-anim .vip-unbox-chest{animation:none!important}
 </head>
 <body>
 
-<div id="root"><main style="max-width:440px;margin:12vh auto;padding:22px;color:#fff;font-family:system-ui,sans-serif;line-height:1.6"><h2>EarnX Pro</h2><p>Interactive app ke liye Live Preview kholein, ya HTML file download karke browser mein open karein. Is file preview mein browser storage available na ho sakti hai.</p><p>Existing account data ke liye update ko apne app ke wahi browser aur website address par use karein.</p></main></div>
+<div id="root"><main style="max-width:440px;margin:12vh auto;padding:22px;color:#fff;font-family:system-ui,sans-serif;line-height:1.6"><h2>Earnxpro</h2><p>Interactive app ke liye Live Preview kholein, ya HTML file download karke browser mein open karein. Is file preview mein browser storage available na ho sakti hai.</p><p>Existing account data ke liye update ko apne app ke wahi browser aur website address par use karein.</p></main></div>
 <div id="toastBox" class="toast-box"></div>
 
 <script>
@@ -3757,7 +3757,7 @@ const DEFAULT_FIREBASE_CONFIG = {
 
 const DEFAULT_TASKS = [
   {id:"daily_login", title:"Daily Check-in", desc:"Open the app and collect today's check-in bonus.", reward:25, icon:"🎁", active:true},
-  {id:"task_explore", title:"Explore EarnX", desc:"Visit all sections (Home, Tasks, Games, Wallet, Profile).", reward:15, icon:"🧭", active:true},
+  {id:"task_explore", title:"Explore Earnxpro", desc:"Visit all sections (Home, Tasks, Games, Wallet, Profile).", reward:15, icon:"🧭", active:true},
   {id:"task_game", title:"Play a Game", desc:"Play at least 1 round of Chicken, Scratch, Spin, Quiz or Puzzle today.", reward:20, icon:"🎮", active:true},
   {id:"task_quiz_5", title:"Complete 5 Quizzes", desc:"Play and answer 5 quiz questions today.", reward:10, icon:"🧠", active:true},
   {id:"task_memory_3", title:"Level Up Memory Match", desc:"Clear at least 3 levels of Memory Match today.", reward:15, icon:"🃏", active:true},
@@ -3775,7 +3775,7 @@ const DEFAULT_TASKS = [
 const DEFAULT_ADMIN_MESSAGES = [
   {
     id: "msg_admin_1",
-    title: "🎉 Welcome to EarnX Pro v1.2 Mega Update!",
+    title: "🎉 Welcome to Earnxpro!",
     sender: "Admin Panel",
     body: "Naye games add ho gaye hain: Daily Quiz Challenge (GK, Science & Tech), Memory Match aur Word Puzzle! Play karein aur coins direct UPI me withdraw karein.",
     date: Date.now() - 3600000 * 2
@@ -3791,7 +3791,7 @@ const DEFAULT_ADMIN_MESSAGES = [
     id: "msg_admin_3",
     title: "📢 System Maintenance & Security",
     sender: "System Admin",
-    body: "EarnX Pro v1.2 updated with fair rewards protection and instant points crediting.",
+    body: "Earnxpro updated with fair rewards protection and instant points crediting.",
     date: Date.now() - 3600000 * 48
   }
 ];
@@ -3799,7 +3799,7 @@ const DEFAULT_ADMIN_MESSAGES = [
 const DEFAULT_APP_UPDATE = {
   version: "1.2",
   releaseDate: "Active Now",
-  title: "EarnX Pro v1.2 Mega Games Update 🚀",
+  title: "Earnxpro Mega Games Update 🚀",
   description: "Naye Quiz, Memory Match aur Word Puzzle games live ho chuke hain! Extra tasks aur guaranteed instant reward engine added.",
   features: [
     "🧠 Daily Quiz Challenge (General Knowledge, Science, Tech & Education - 5 pts/win, 10 Daily)",
@@ -3820,7 +3820,7 @@ const DEFAULT_APP_UPDATE = {
 const DEFAULT_POPUP_POSTER = {
   enabled: true,
   imageUrl: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=85",
-  title: "🚀 EarnX Pro v1.2 New Games Active!",
+  title: "🚀 Earnxpro New Games Active!",
   subtitle: "Daily Quiz, Memory Match aur Word Puzzle khelein aur daily unlimited reward points earn karein. Instant UPI Withdrawals chalu hain!"
 };
 
@@ -3961,7 +3961,7 @@ function triggerPhoneAndAppNotification(m){
   // 2) Vibrate phone briefly if supported
   try{ if(navigator.vibrate) navigator.vibrate([120, 60, 120]); }catch(e){}
 
-  const notifTitle = m.title || 'EarnX Pro Notification';
+  const notifTitle = m.title || 'Earnxpro Notification';
   const bodyTxt = (m.body || '') + (Number(m.rewardCoins||0)>0 ? ` (+${Number(m.rewardCoins)} coins gift!)` : '');
 
   // 3) Native Android / Capacitor LocalNotifications (when wrapped as Play Store APK/AAB)
@@ -4782,7 +4782,7 @@ function checkAndShowPopupPoster(){
       
       <div style="position:relative;z-index:5;padding:24px;text-align:center;margin-top:auto">
         <span style="background:linear-gradient(135deg,var(--gold),var(--gold2));color:#111;padding:4px 14px;border-radius:99px;font-size:11px;font-weight:900;letter-spacing:1px;display:inline-block;margin-bottom:10px">VERSION 1.2 LIVE</span>
-        <h2 style="font-size:24px;color:#fff;line-height:1.2;margin-bottom:8px">${escapeHTML(poster.title || 'Welcome to EarnX Pro v1.2')}</h2>
+        <h2 style="font-size:24px;color:#fff;line-height:1.2;margin-bottom:8px">${escapeHTML(poster.title || 'Welcome to Earnxpro')}</h2>
         <p style="font-size:13px;color:#d8e5f7;line-height:1.5;max-width:440px;margin:auto">${escapeHTML(poster.subtitle || 'Naye Quiz, Memory & Puzzle games live ho chuke hain!')}</p>
       </div>
     </div>
@@ -5021,7 +5021,7 @@ function openInboxModal(){
         const perm = await Notification.requestPermission();
         if(perm === "granted"){
           toast("🔔 Phone notifications ON ho gaye!", "success");
-          try{ new Notification("EarnX Pro Alerts ON", { body: "Ab Admin ke sabhi messages aapke phone notification me aayenge!" }); }catch(e){}
+          try{ new Notification("Earnxpro Alerts ON", { body: "Ab Admin ke sabhi messages aapke phone notification me aayenge!" }); }catch(e){}
           openInboxModal();
           return;
         }
@@ -6403,7 +6403,7 @@ function initScratchModal(dailyLimit){
   ctx.fillStyle = "rgba(0,0,0,0.15)";
   ctx.font = "bold 16px Inter, sans-serif";
   ctx.textAlign = "center";
-  ctx.fillText("★ EARNX PRO ★", 140, 110);
+  ctx.fillText("★ EARNXPRO ★", 140, 110);
   ctx.font = "bold 20px Inter, sans-serif";
   ctx.fillText("SCRATCH & WIN", 140, 140);
   ctx.font = "12px Inter, sans-serif";
@@ -8794,7 +8794,7 @@ function generateAiSupportReply(message){
   }
 
   if(lower.includes("hello") || lower.includes("hi") || lower.includes("namaste") || lower.includes("hey")){
-    return "Namaste! Main EarnX Pro v1.2 AI Support Assistant hoon. Aapko withdrawal, points, quiz, memory match, word puzzle, spin ya tasks me koi bhi samasya ho toh yahan likhein, main turant madad karunga.";
+    return "Namaste! Main Earnxpro AI Support Assistant hoon. Aapko withdrawal, points, quiz, memory match, word puzzle, spin ya tasks me koi bhi samasya ho toh yahan likhein, main turant madad karunga.";
   }
 
   return "Aapki request receive ho gayi hai. Kripya apna prashn thoda saaf likhein taaki main sahi madad kar sakoon (jaise UPI withdrawal, quiz, memory game, ya word puzzle).";
@@ -8808,7 +8808,7 @@ function openSupportModal(){
   if(user.chatHistory.length === 0){
     user.chatHistory.push({
       sender: "ai",
-      text: `Namaste ${escapeHTML(user.name)} ji! Main EarnX Pro v1.2 AI Assistant hoon. Aapko withdrawal, games, wallet ya tasks me kya problem aa rahi hai? Yahan likhiye, main instant madad karta hoon.`,
+      text: `Namaste ${escapeHTML(user.name)} ji! Main Earnxpro AI Assistant hoon. Aapko withdrawal, games, wallet ya tasks me kya problem aa rahi hai? Yahan likhiye, main instant madad karta hoon.`,
       time: new Date().toLocaleTimeString([], {hour: '2-digit', minute:'2-digit'})
     });
     saveDB();
@@ -8829,7 +8829,7 @@ function openSupportModal(){
         <div class="wa-chat-header">
           <div class="wa-avatar">🤖</div>
           <div style="flex:1">
-            <h4 style="font-size:14px;color:#fff">EarnX AI Support Assistant</h4>
+            <h4 style="font-size:14px;color:#fff">Earnxpro AI Support Assistant</h4>
             <div class="wa-status">● Online | Instant Solution</div>
           </div>
         </div>
@@ -9063,7 +9063,7 @@ function renderReferral(user){
   });
 }
 
-function renderTop(title="EarnX Pro"){
+function renderTop(title="Earnxpro"){
   const user = getUser();
   const isVip = user && (user.isVipBranch || user.isVip || user.isVipUltra || user.isVipGrand || user.isVipDiamond || user.isVipIosGlass);
   const vipTier = !user ? null : user.isVipIosGlass ? {k:'tierGrand',c:'topvip-grand',n:'LV6 iOS'}
@@ -9112,7 +9112,7 @@ function renderHome(user){
         <span class="coin-3d">${uiIcon("coin3d")}</span>
         <div class="bal-top-text">
           <div class="balance-label">Available Balance</div>
-          <div class="bal-sub">EarnX Coins</div>
+          <div class="bal-sub">Earnxpro Coins</div>
         </div>
       </div>
       <div class="balance-row">
@@ -9315,7 +9315,7 @@ function renderGames(){
     <section class="card games-arcade-hero">
       <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
         <div>
-          <span style="font-size:10.5px;color:#5ce1ff;font-weight:900;letter-spacing:1.1px;text-transform:uppercase">EARNX ARCADE HUB</span>
+          <span style="font-size:10.5px;color:#5ce1ff;font-weight:900;letter-spacing:1.1px;text-transform:uppercase">EARNXPRO ARCADE HUB</span>
           <h2 style="font-size:20px;font-weight:950;margin-top:3px">Play &amp; Win Instant Coins</h2>
           <p style="font-size:12px;color:rgba(216,232,255,.78);margin-top:4px">Naya Lucky Dice 3D + sabhi classic games full screen me khelein.</p>
         </div>
@@ -9486,7 +9486,7 @@ function renderWallet(user){
         <span class="coin-3d">${uiIcon("coin3d")}</span>
         <div class="bal-top-text">
           <div class="balance-label">Total Points Balance</div>
-          <div class="bal-sub">EarnX Coins</div>
+          <div class="bal-sub">Earnxpro Coins</div>
         </div>
       </div>
       <div class="balance coin-amount" style="margin-top:8px">${formatCoins(user.balance)} <small>pts</small></div>
@@ -9826,7 +9826,7 @@ function renderAuth(){
   <main class="auth">
     <section class="auth-card">
       <div class="auth-logo auth-logo-3d"><span class="al-gloss"></span><span class="al-ring"></span><span class="al-ring r2"></span><svg class="auth-logo-emblem" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="exAuthG" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ffffff"/><stop offset="50%" stop-color="#dff4ff"/><stop offset="100%" stop-color="#ffd86b"/></linearGradient></defs><path d="M24 4L41 16L34 42H14L7 16L24 4Z" fill="url(#exAuthG)" fill-opacity=".26" stroke="#ffffff" stroke-width="2.2" stroke-linejoin="round"/><path d="M24 9L34 19L24 39L14 19L24 9Z" fill="url(#exAuthG)"/><path d="M24 9L34 19H14L24 9Z" fill="rgba(255,255,255,.85)"/></svg></div>
-      <h1>EarnX Pro</h1>
+      <h1>Earnxpro</h1>
       <p class="subtitle">Quiz, Memory Match, Puzzle aur Aviator khelein &mdash; coins kamayein aur UPI me withdraw karein.</p>
       <div class="auth-badges">
         <span class="auth-badge"><span class="ab-ico">${uiIcon("coin3d")}</span>Daily rewards</span>

@@ -1,0 +1,6 @@
+{
+  "appId": "com.earnxpro.app",
+  "appName": "Earnxpro",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}

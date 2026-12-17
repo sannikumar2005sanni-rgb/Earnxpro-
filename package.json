@@ -1,0 +1,28 @@
+{
+  "name": "earnxpro-",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.html",
+  "scripts": {
+    "build": "mkdir -p www && cp index.html www/index.html && npx cap sync android",
+    "android": "npx cap open android",
+    "apk": "npm run build && cd android && ./gradlew assembleDebug"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sannikumar2005sanni-rgb/Earnxpro-.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/sannikumar2005sanni-rgb/Earnxpro-/issues"
+  },
+  "homepage": "https://github.com/sannikumar2005sanni-rgb/Earnxpro-#readme",
+  "dependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/cli": "^9.2.0",
+    "@capacitor/core": "^9.2.0"
+  }
+}
